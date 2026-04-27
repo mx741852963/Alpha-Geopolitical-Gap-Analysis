@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/my_app.log
+
+# User data (generated at runtime)
+app/assets/themes/user_profile.text
+app/assets/themes/user_flag.text
